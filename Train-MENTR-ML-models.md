@@ -23,7 +23,7 @@ These are required even if you use Docker or Singularity images.
 
 ### Pre-calculated chromatin effects (TSS +/-100-kb) and CAGE transcriptome
 
-We deposited the files [Here](https://1drv.ms/u/s!ApXoGkNNpqunsJkkCOlbdp1Lo5604w?e=o1cW3F).
+We deposited the files [Here](https://doi.org/10.5281/zenodo.5348471).
 - The `FANTOM5` directory contains pre-processed CAGE transcriptomes of 1,829 samples from the major human primary cell types and tissues.
     - In the training scripts, we calculate mean expression levels of a transcript for 347 types of sample ontologies, which is a set of the non-redundant cells (n = 173) and tissues (n = 174).
     - sample_ontology_File file is `supp_table_10.sample_ontology_information.tsv.gz` under resources
@@ -97,7 +97,7 @@ You can use `resources/F5.cage_cluster.hg19.info.tsv.gz`.
 
 ### Pre-calculated epigenetic features for MENTR (TSS +/- 100-kb)
 
-You can download the pre-calculated file `cage_peak_seqEffects.peak_window_100000.reduced_wo_strand.txt.gz` from [Here](https://1drv.ms/u/s!ApXoGkNNpqunsJkkCOlbdp1Lo5604w?e=o1cW3F).
+You can download the pre-calculated file `cage_peak_seqEffects.peak_window_100000.reduced_wo_strand.txt.gz` from [Here](https://doi.org/10.5281/zenodo.5348471).
 
 If you prepare this on your own, please refer to the scripts.
 NOTE: The python script is strongly referring to the ExPecto paper's one. Thanks to the authors.
@@ -147,7 +147,7 @@ gzip ${OUT}
 ### Expression data
 
 CAGE transcriptome data (TSV); 1st column is cluster ID (the header must be `clusterID`) and 2nd- columns are normalized but antilogarithm expression levels.
-Ready-to-use FANTOM5 and LCL's expression data were deposited in [Here](https://1drv.ms/u/s!ApXoGkNNpqunsJkkCOlbdp1Lo5604w?e=o1cW3F).
+Ready-to-use FANTOM5 and LCL's expression data were deposited in [Here](https://doi.org/10.5281/zenodo.5348471).
 
 We use autosomal without chr8 as training or validation (Herein, both are listed together as `train` in the python script at first; however, this is randomly split into the two types of the dataset in the script); chr8 as testing; else as others;
 
