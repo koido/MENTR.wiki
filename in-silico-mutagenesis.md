@@ -45,7 +45,7 @@ bash bin/02.collect.inputs.sh -o ${cmn_dir}
 If you want to parallelize GPU computation, please modify the last for-loop of `src/sh/insilico_mutgen_run.sh` that is referred from the following shell script.
 
 ```bash
-bash bin/03.run.mutgen.sh -o ${cmn_dir}
+bash bin/03.run.mutgen.sh -o ${cmn_dir} -m ${deepsea} -f ${hg19_fa}
 ```
 
 ## Step4: Postprocessing: Check output files and collect all results in a file.
